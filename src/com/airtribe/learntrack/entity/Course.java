@@ -8,7 +8,6 @@ public class Course {
     private boolean active;
 
     public Course(String courseId,String courseName, String description, int durationInWeeks, boolean active) {
-       // super(id,firstName,LastName,email);
         this.courseId=courseId;
         this.courseName = courseName;
         this.description = description;
